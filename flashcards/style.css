@@ -6,7 +6,6 @@
 body {
     color: white;
     box-sizing: border-box;
-    margin: 0;
     padding: 0;
     font-family: 'DejaVu Sans Mono', monospace;
     background-color: black;
@@ -17,4 +16,12 @@ body {
     background-color: #202020;
     text-shadow: 2px 2px 1px rgba(0, 0, 0);
     box-shadow: 0px 0px 3px rgb(255, 255, 255);
+}
+/*align all of them to the center of the screen and size to 80%*/
+/*not working*/
+.cartao{
+    margin-left: 10%;
+    margin-right: 10%;
+    max-width: 80%;
+    text-align: center;
 }
