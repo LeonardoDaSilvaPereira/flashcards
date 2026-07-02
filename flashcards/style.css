@@ -2,26 +2,33 @@
     font-family: 'DejaVu Sans Mono';
     src:url('DejaVuSansMono.ttf') format('truetype');
 }  
-
 body {
     color: white;
     box-sizing: border-box;
     padding: 0;
     font-family: 'DejaVu Sans Mono', monospace;
     background-color: black;
+    text-align: center;
     display: flex;
+    justify-content: center;
 }
 
 [class*="cartao-"]{
+    width: 40vw;
     background-color: #202020;
     text-shadow: 2px 2px 1px rgba(0, 0, 0);
     box-shadow: 0px 0px 3px rgb(255, 255, 255);
 }
-/*align all of them to the center of the screen and size to 80%*/
-/*not working*/
-.cartao{
-    margin-left: 10%;
-    margin-right: 10%;
-    max-width: 80%;
-    text-align: center;
+
+.cartao-imagem{
+    width: 80%;
+    height: auto;
+    box-shadow: 0px 0px 0px rgb(0, 0, 0);
+    border: 2px solid black;
+}
+
+
+/*remove the scroll bar*/
+body::-webkit-scrollbar {
+    display: none;
 }
