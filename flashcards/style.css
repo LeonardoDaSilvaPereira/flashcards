@@ -2,6 +2,7 @@
     font-family: 'DejaVu Sans Mono';
     src:url('DejaVuSansMono.ttf') format('truetype');
 }  
+
 body {
     color: white;
     box-sizing: border-box;
@@ -27,8 +28,26 @@ body {
     border: 2px solid black;
 }
 
-
-/*remove the scroll bar*/
 body::-webkit-scrollbar {
     display: none;
 }
+
+.cartao-interno { 
+  position: relative; 
+  transition: transform 0.8s; 
+  transform-style: preserve-3d; 
+} 
+
+.cartao-frente, 
+.cartao-verso { 
+  position: absolute; 
+  backface-visibility: hidden; 
+} 
+
+.cartao-verso { 
+  transform: rotateY(180deg); 
+} 
+
+.cartao:hover .cartao-interno { 
+  transform: rotateY(180deg); 
+} 
