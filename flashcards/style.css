@@ -17,6 +17,12 @@ body {
     justify-content: center;
 }
 
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 [class*="cartao-"]{
     width: 40vw;
     background-color: #202020;
@@ -25,7 +31,7 @@ body {
 }
 
 article {
-  margin-bottom:26vw;
+  position: relative;
 }
 
 .cartao-imagem{
@@ -45,13 +51,16 @@ body::-webkit-scrollbar {
   transform-style: preserve-3d; 
 } 
 
-.cartao-frente, 
-.cartao-verso { 
-  position: absolute; 
+.cartao-frente { 
+  position: relative;
   backface-visibility: hidden; 
 } 
 
 .cartao-verso { 
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden; 
   transform: rotateY(180deg); 
 } 
 
